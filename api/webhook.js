@@ -12,32 +12,7 @@ const MOVIES = [
   {
     title: "Cewek Pramuka Colmek",
     genre: "Colmek",
-    message_id: 5
-  },
-  {
-    title: "Main di Mobil Sama Ayang",
-    genre: "Main",
-    message_id: 6
-  },
-  {
-    title: "Ngemot Punya Ayang di Kelas",
-    genre: "Main",
-    message_id: 7
-  },
-  {
-    title: "Cewek Hijab Mulus Colmek",
-    genre: "Colmek",
-    message_id: 8
-  },
-  {
-    title: "Main Sama Adik",
-    genre: "Main",
-    message_id: 9
-  },
-  {
-    title: "Anak SD Colmek",
-    genre: "Colmek",
-    message_id: 10
+    message_id: 3
   }
 ];
 

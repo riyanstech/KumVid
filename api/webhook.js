@@ -10,9 +10,19 @@ const ADMIN_URL = "https://t.me/NaisaAfni";
 // Daftar video berdasarkan message_id di channel Telegram.
 const MOVIES = [
   {
-    title: "Cewek Pramuka Colmek",
-    genre: "Colmek",
-    message_id: 3
+    title: "Video 1",
+    genre: "Sex",
+    message_id: 4
+  },
+    {
+    title: "Video 2",
+    genre: "Sex",
+    message_id: 5
+  },
+    {
+    title: "Video 3",
+    genre: "Susu",
+    message_id: 6
   }
 ];
 

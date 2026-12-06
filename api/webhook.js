@@ -5,7 +5,7 @@ const WEBHOOK_SECRET = process.env.WEBHOOK_SECRET;
 
 const TELEGRAM_API = `https://api.telegram.org/bot${BOT_TOKEN}`;
 
-const ADMIN_URL = "https://t.me/NaisaAfni";
+const ADMIN_URL = "https://t.me/SarahAuliaP";
 
 // Daftar video berdasarkan message_id di channel Telegram.
 const MOVIES = [
